@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Questrial&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+.body3{
+background-image: url(Img/imagem1.jpg);
+}
+.coment{
+font-size: 20px;
+text-align: center;
+font-family: "Lobster", sans-serif; 
+color:white; 
+}

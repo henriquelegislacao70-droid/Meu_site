@@ -1,0 +1,33 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Questrial&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+
+
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+  background-image: url(Img/freepik-7840821.jpg);
+  background-repeat: no-repeat;
+  background-position: right 0;
+  }
+  
+  h1{
+    font-size: 30px;
+    font-family: "Lobster", sans-serif;  text-align: center;
+    color: white;
+}
+  
+ p{
+    color: white;
+    font-size:20px;
+     font-family: "Special Elite", system-ui;
+
+  }
+
+ 
