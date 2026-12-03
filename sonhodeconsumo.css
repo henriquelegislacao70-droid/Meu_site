@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Questrial&display=swap'); 
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+h1{
+    font-family:"Lobster", sans-serif ;
+    color:#ffffff;
+    text-align: center;
+    margin-top: 5%;
+    font-size: 40px;
+}
+body{
+    background-image: url(Img/meusite.jpg);
+    color: #ffffff;
+    font-family: "Outfit", sans-serif;
+    
+}
+p{
+       font-family: "Outfit", sans-serif;
+       font-size: 20px;
+       margin-left: 2%;
+       margin-right: 2%;
+}
+
